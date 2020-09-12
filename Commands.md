@@ -16,14 +16,14 @@ Will then search Google for "cats and dogs"<br>
 * Will open a URI for your system based on a shortname. Currently the only supported shortnames are:
     - settings : Open Microsoft 10 System Settings.
     - steam : Opens Steam Game Library.
-    - help : Displays this shortname list.
-<br>
+    - help : Displays this shortname list.<br>
+
 **clear**
-* Clears the Text Box as well as the Output Lines.
-<br>
+* Clears the Text Box as well as the Output Lines.<br>
+
 **help**
-* Displays a help dialog showing all available commands.
-<br>
+* Displays a help dialog showing all available commands.<br>
+
 **whoami**
 * Displays the current User Agent for your Web Browser.
-<br>
+
